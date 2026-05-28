@@ -1,0 +1,6 @@
+{
+  "name": "EqualCut",
+  "description": "Precision shape divider and geometric partitioning utility for perfect visual and numerical calculations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
